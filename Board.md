@@ -2,7 +2,8 @@
 
 The board should have the properties:
 - `map`, a 2D array of segments,
-- `match`, an int defining the required length of a chain
+- `match`, an int defining the required length of a chain,
+- `state`, any of the three [states](https://github.com/oofsauce/puyopuyo/wiki/State/) defined in `utils.js`
 
 with methods:
 - `CheckSurroundingCells(color, cells, checked_cells)`, which returns an array of cells along the same chain, to be called recursively,
