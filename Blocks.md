@@ -1,5 +1,5 @@
 ### Definition
-A block represents a controllable piece of Puyos (referred to as cells of the block). A block should be a function exported from the `blocks` constant in `blocks.js`, taking two arguments: `colors`, and `rot`.
+A block represents a controllable piece of Puyos (referred to as cells of the block). A block should be a function exported from the `blocks` constant in `utils.js`, taking two arguments: `colors`, and `rot`.
 
 - `colors` should be an array of color values passed to the block,
 
