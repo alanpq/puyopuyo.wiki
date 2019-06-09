@@ -24,4 +24,4 @@ const blocks = {
 ```
 
 We take in `colors` and `rot`, and return an array of 2 cells: `[0, 0, colors[0]]`, the root cell, followed by a relevant cell based on its rotation (either `[0, rot-1, colors[1]]` or `[rot-2, 0, colors[1]]`). The result will look like:
-![](https://user-images.githubusercontent.com/33574023/59153402-8979fa00-8a50-11e9-973a-574395ff35e5.png)
+![](https://user-images.githubusercontent.com/33574023/59154205-29da1980-8a65-11e9-9769-dadf903c0993.png)
