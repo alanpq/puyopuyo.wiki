@@ -10,7 +10,7 @@ A block should return an array containing it's segments. Each segment should be 
 ### Example
 The basic block of PuyoPuyo has two segments. The implementation of the basic block is as follows:
 ```javascript
-export const blocks = {
+const blocks = {
 
     basic: (colors, rot) => {
         if (rot % 2 == 0) {
@@ -19,7 +19,7 @@ export const blocks = {
             return [[0, 0, colors[0]], [rot-2, 0, colors[1]]]
         }
     },
-    ...
+    // ...
 }
 ```
 
